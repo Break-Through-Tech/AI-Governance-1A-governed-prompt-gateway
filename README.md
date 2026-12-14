@@ -16,11 +16,10 @@ failed ones, ends as one auditable decision record with its route reason, tokens
 
 | Name | GitHub Handle | Contribution |
 |------|---------------|--------------|
-| Stefanie Nguyen | @stephanienguyn | LangGraph pipeline and state, model-tier router and its evaluation, Gemini provider with cost tracking, PII masking, fail-closed adapters, audit log, gateway demo page |
+| Stefanie Nguyen | @stefanienguyn | LangGraph pipeline and state, model-tier router and its evaluation, Gemini provider with cost tracking, PII masking, fail-closed adapters, audit log, gateway demo page |
 | Joohye Lee | @j00lee | Dataset preparation and provenance, FAQ retrieval, exact and semantic response cache, output-compliance gate, banking chat interface |
 | Carlos Tapia Lopez | @Clopeztapia | Input guardrails: four-rule banking policy prompt and NeMo Guardrails flow, toxic-prompt and jailbreak datasets |
 | Erika Poirier | @ratinmyravioli | Banking77 intent classifier, intent-to-prompt and tier suggestion workflow |
-| Hari Raghavan | _add handle_ | _confirm contribution before publishing_ |
 
 ---
 
