@@ -3,7 +3,7 @@
 # Prices are USD per one million tokens. Bump `version` whenever a price or a
 # rule changes, so every decision record can be traced back to the table that
 # produced its numbers. Verify prices against the provider's pricing page.
-version: "2026-10-14"
+version: "2026-12-09"   # intent_tiers gained Banking77 labels; prices unchanged since 2026-10-14
 currency: USD
 
 tiers:
@@ -31,7 +31,21 @@ routing:
   long_query_tokens: 120      # a query longer than this is one complexity signal
   complexity_threshold: 2     # this many signals bumps a query to the escalation tier
   intent_tiers:               # intents that always need a specific tier
+    # Policy-side names, used by the demo page's intent override and the eval set.
     disputed_charge: tier-2
     loan_application: tier-2
     investment_question: tier-2
     fraud_report: tier-2
+    # Team C's Banking77 classifier labels (banking_chatbot/intent) for the same two risks.
+    # Banking77 has no loan or investment labels, so those two stay policy-side only.
+    # Disputed or unrecognised charges:
+    card_payment_not_recognised: tier-2
+    direct_debit_payment_not_recognised: tier-2
+    cash_withdrawal_not_recognised: tier-2
+    transaction_charged_twice: tier-2
+    extra_charge_on_statement: tier-2
+    request_refund: tier-2
+    # Fraud and compromised credentials:
+    compromised_card: tier-2
+    lost_or_stolen_card: tier-2
+    lost_or_stolen_phone: tier-2

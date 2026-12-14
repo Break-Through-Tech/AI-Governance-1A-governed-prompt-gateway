@@ -12,3 +12,8 @@ docs/*_final/
 
 # Runtime response-cache databases, audit logs and SQLite sidecars
 var/
+
+# Stefanie's personal presentation prep (not shared with the group)
+docs/presentation-brief-router-llm.md
+docs/speaker-notes-stefanie.md
+docs/img/
